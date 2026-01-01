@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Lesson 1</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+</head>
+<script><
+
+// BACKGROUND MUSIC
+const bgMusic = new Audio("sounds/bg-music.mp3");
+bgMusic.loop = true;
+bgMusic.volume = 0.3;
+let musicOn = true;
+
+function toggleMusic() {
+  if (musicOn) {
+    bgMusic.pause();
+  } else {
+    bgMusic.play();
+  }
+  musicOn = !musicOn;
+}
+</script>
+
+<body>
+
+<h2>Apa itu Perkalian?</h2>
+<p>Perkalian adalah penjumlahan berulang.</p>
+<p>2 × 3 = 6</p>
+
+<a href="quiz1.html">
+  <button>Lanjut</button>
+</a>
+
+</body>
+</html>
